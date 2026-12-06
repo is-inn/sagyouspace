@@ -110,3 +110,5 @@
 1. iOS 初回DL：App Store Connect →「App アナリティクス」→ アプリを選ぶ →「初回ダウンロード数」（期間＝その日1日・地域＝すべて）。
 2. Android 獲得：Play Console →「統計情報」→「ユーザー獲得数（新規）」（その日1日）。rooter は Android 版なしで「—」。
 3. 記事・SNS 別：ASC「App アナリティクス」→「キャンペーン」で ct ごとの初回DL（lp／instagram／x／mimamori など）、Play は「ユーザー獲得レポート」の UTM（utm_campaign）ごとの数を、`ct=lp:1, ct=instagram:0` のように書く。
+
+- 12/7 記事の数（マーケ ETC-002）：今週 12/1〜12/7 の新記事 7本（まなび 6：koukousei・noaccount・nigate・otona・sumaho・shukudai／rooter 1：kintore）。公開 html 数：まなび LP 24（app/ 除く）・rooter 6（webtest 含む）
